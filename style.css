@@ -14,7 +14,6 @@ form {
     margin: auto;
     padding: 10px;
     box-sizing: border-box;
-
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -33,7 +32,6 @@ form p {
 
 .form-group label {
     width: 115px;
-    text-align: right;
 }
 
 .form-group input {
