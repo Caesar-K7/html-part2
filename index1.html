@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link rel="stylesheet" href="style1.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Form Pengisian Data Diri</h1>
+    </header>
+    <form class="form" method="post">
+      <h2>Silahkan Isi dengan Sesuai</h2>
+      <div>
+        <label class="bold">Nama</label>
+        <input type="text" placeholder="Masukan Nama Anda..." required />
+      </div>
+      <div>
+        <label class="bold">Agama</label>
+        <input type="text" placeholder="Masukan Agama Anda..." required />
+      </div>
+      <div>
+        <label class="bold">Tanggal Lahir</label>
+        <input type="date" placeholder="Masukan email Anda..." required />
+      </div>
+      <label class="bold">Jenis Kelamin</label>
+      <div class="radio">
+        <label>Laki-laki</label>
+        <input type="radio" value="laki-laki" name="gender" required/>
+        <label>Perempuan</label>
+        <input type="radio" value="perempuan" name="gender" required/>
+      </div>
+      <div>
+        <label class="bold">Alamat</label>
+        </div>
+        <div>
+        <textarea rows="4" cols="50"></textarea>
+      </div>
+      <button class="button-success">Submit</button>
+      <button type="reset" class="button-danger">Reset</button>
+    </form>
+  </body>
+</html>
