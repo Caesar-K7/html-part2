@@ -30,13 +30,8 @@ form p {
     gap: 5px;
 }
 
-.form-group label {
+form label {
     width: 115px;
-}
-
-.form-group input {
-    height: 18px;
-    box-sizing: border-box;
 }
 
 .mid{
